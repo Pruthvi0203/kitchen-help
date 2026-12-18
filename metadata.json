@@ -1,0 +1,6 @@
+{
+  "name": "FirstPan",
+  "description": "A step-by-step guided cooking companion for beginners with interactive timers, sensory cues, knife skills, and kitchen helpers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
